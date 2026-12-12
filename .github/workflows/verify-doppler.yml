@@ -28,7 +28,7 @@ jobs:
     steps:
       - name: Fetch automation credentials
         id: credentials
-        uses: dopplerhq/secrets-fetch-action@451892f16195f9ac360e1a5bcbf0b5fd0e957534 # v2.0.0
+        uses: dopplerhq/secrets-fetch-action@b2b4eeeab4991d60546bcba16f46a189eda9e764 # v2.0.1
         with:
           auth-method: oidc
           doppler-identity-id: ${{ vars.DOPPLER_AUTOMATION_IDENTITY_ID }}
@@ -58,7 +58,7 @@ jobs:
       - name: Attempt unrelated credential access
         id: forbidden
         continue-on-error: true
-        uses: dopplerhq/secrets-fetch-action@451892f16195f9ac360e1a5bcbf0b5fd0e957534 # v2.0.0
+        uses: dopplerhq/secrets-fetch-action@b2b4eeeab4991d60546bcba16f46a189eda9e764 # v2.0.1
         with:
           auth-method: oidc
           doppler-identity-id: ${{ vars.DOPPLER_AUTOMATION_IDENTITY_ID }}
